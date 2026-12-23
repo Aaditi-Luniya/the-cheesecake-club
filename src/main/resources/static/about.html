@@ -1,0 +1,344 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | The Cheesecake Club</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet">
+    <style>
+        html, body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+    
+/* ==============================
+   COMMON PREMIUM NAVIGATION
+============================== */
+/* Full Width Navigation */
+.premium-navbar {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    background-color: #4b2e24;
+    padding: 12px 0;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Remove width restriction */
+.premium-navbar .container-fluid {
+    width: 100%;
+    max-width: 100%;
+    padding-left: 45px;
+    padding-right: 45px;
+    margin:0;
+}
+
+
+/* Brand Section */
+
+.premium-navbar .brand-section {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+}
+
+.premium-navbar .brand-section img {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #e5c39b;
+}
+
+.premium-navbar .brand-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.premium-navbar .brand-name {
+    color: #fff5e9;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.premium-navbar .brand-text small {
+    color: #e5c39b;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+/* Navigation Links */
+
+.premium-navbar .navbar-nav {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.premium-navbar .nav-link {
+    color: #fff5e9 !important;
+    font-size: 15px;
+    font-weight: 500;
+    padding: 12px 14px !important;
+    position: relative;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+/* Hover Effect */
+
+.premium-navbar .nav-link:hover {
+    color: #e5c39b !important;
+}
+
+/* Active Link */
+
+.premium-navbar .nav-link.active {
+    color: #e5c39b !important;
+    font-weight: bold;
+}
+
+.premium-navbar .nav-link::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: #e5c39b;
+    bottom: 5px;
+    left: 14px;
+    transition: 0.3s;
+}
+
+.premium-navbar .nav-link:hover::after,
+.premium-navbar .nav-link.active::after {
+    width: calc(100% - 28px);
+}
+
+/* Mobile Navigation */
+
+.premium-navbar .navbar-toggler {
+    border: 1px solid #e5c39b;
+}
+
+.premium-navbar .navbar-toggler-icon {
+    filter: brightness(0) invert(1);
+}
+
+@media (max-width: 991px) {
+
+    .premium-navbar .navbar-collapse {
+        padding-top: 15px;
+    }
+
+    .premium-navbar .navbar-nav {
+        align-items: flex-start;
+        gap: 2px;
+    }
+
+    .premium-navbar .nav-link {
+        padding: 10px 5px !important;
+    }
+
+    .premium-navbar .brand-name {
+        font-size: 18px;
+    }
+}
+
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #fff8f2;
+            color: #4b3328;
+        }
+
+        header {
+            background: #70452f;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+        header h2 {
+            font-size: 25px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        .about {
+            padding: 70px 10%;
+            text-align: center;
+        }
+
+        .about h1 {
+            font-size: 38px;
+            margin-bottom: 20px;
+            color: #70452f;
+        }
+
+        .about p {
+            max-width: 850px;
+            margin: 15px auto;
+            line-height: 1.8;
+            font-size: 17px;
+        }
+
+        .about img {
+            width: 100%;
+            max-width: 650px;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 15px;
+            margin-top: 30px;
+        }
+
+        footer {
+            background: #70452f;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media(max-width: 600px) {
+            header {
+                gap: 15px;
+            }
+
+            nav a {
+                margin-left: 0;
+                margin-right: 12px;
+            }
+
+            .about h1 {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>The Cheesecake Club</h2>
+
+
+<!-- COMMON HEADER AND NAVIGATION -->
+<nav class="navbar navbar-expand-lg premium-navbar">
+
+    <div class="container-fluid px-4 px-lg-5">
+
+        <!-- Logo and Brand -->
+        <a class="navbar-brand brand-section" href="index.html">
+
+            <img src="/images/The Cheesecake1.jpeg"
+                 alt="The Cheesecake Club Logo">
+
+            <div class="brand-text">
+                <span class="brand-name">The Cheesecake Club</span>
+                <small>A Little Slice of Happiness</small>
+            </div>
+
+        </a>
+
+        <!-- Mobile Menu Button -->
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#mainNavbar"
+                aria-controls="mainNavbar"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <!-- Navigation Links -->
+        <div class="collapse navbar-collapse" id="mainNavbar">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="menu.html">Our Menu</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About Us</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="gallery.html">Gallery</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact Us</a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+</nav>
+    
+
+
+</header>
+
+<section class="about">
+    <h1>About The Cheesecake Club</h1>
+
+    <p>
+        Welcome to The Cheesecake Club, where every slice is
+        made to bring happiness to your day.
+    </p>
+
+    <p>
+        We believe that desserts should be special. Our goal
+        is to offer delicious, fresh and creamy cheesecakes
+        made with love and quality ingredients.
+    </p>
+
+    <p>
+        From classic flavours to exciting creations, we want
+        every bite to be a memorable experience.
+    </p>
+
+    <img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=1000"
+         alt="Delicious Cheesecake">
+</section>
+
+<footer>
+    <p>© 2026 The Cheesecake Club. All Rights Reserved.</p>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
