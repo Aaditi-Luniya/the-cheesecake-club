@@ -32,7 +32,9 @@ build/
 ### VS Code ###
 .vscode/
 # Keep database credentials private
-src/main/resources/application.properties
+
 # TiDB security certificate
 certs/
 *.pem
+# Local configuration
+.env
