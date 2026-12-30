@@ -9,6 +9,7 @@ import com.thecheesecake.entity.Contact;
 import com.thecheesecake.repository.ContactRepository;
 
 @Controller
+@CrossOrigin(origins = "https://the-cheesecake-club-site.onrender.com")
 public class ContactController {
 
     private final ContactRepository contactRepository;

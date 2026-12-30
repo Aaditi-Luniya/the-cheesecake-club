@@ -14,6 +14,50 @@
     margin: 0;
     padding: 0;
 }
+
+/* Get in Touch Section */
+.get-in-touch {
+    background: #fff8f2;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.get-in-touch h2 {
+    color: #8b5e3c;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.get-in-touch p {
+    color: #70452f;
+    margin-bottom: 30px;
+}
+
+.contact-info-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.contact-info-card {
+    background: #fffaf6;
+    width: 300px;
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+}
+
+.contact-info-card h3 {
+    font-size: 20px;
+    margin: 15px 0;
+}
+
+.contact-info-card p {
+    margin: 0;
+    line-height: 1.6;
+}
        
 /* ==============================
    COMMON PREMIUM NAVIGATION
@@ -318,7 +362,7 @@
 <body>
 
 <header>
-    <h2>The Cheesecake Club</h2>
+    
 
 <!-- COMMON HEADER AND NAVIGATION -->
 <nav class="navbar navbar-expand-lg premium-navbar">
@@ -381,7 +425,36 @@
 
     </div>
 </nav>
+<!-- GET IN TOUCH SECTION -->
+<section class="get-in-touch">
 
+    <h2>Get in Touch</h2>
+    <p>We'd love to hear from you! Feel free to contact us.</p>
+
+    <div class="contact-info-container">
+
+        <div class="contact-info-card">
+            <div style="font-size:30px;">📞</div>
+            <h3>Phone Number</h3>
+            <p>+91 9422989433</p>
+        </div>
+
+        <div class="contact-info-card">
+            <div style="font-size:30px;">📍</div>
+            <h3>Our Address</h3>
+            <p>AdinathNagar Kharamala Shirur,<br>
+            Pune, Maharashtra, India.</p>
+        </div>
+
+        <div class="contact-info-card">
+            <div style="font-size:30px;">✉️</div>
+            <h3>Email Address</h3>
+            <p>thecheesecakeclub@gmail.com</p>
+        </div>
+
+    </div>
+
+</section>
 
 
     
@@ -442,7 +515,7 @@ document.getElementById("contactForm").addEventListener("submit", async function
     };
 
     try {
-        const response = await fetch("/api/contact", {
+      const response = await fetch("https://the-cheesecake-club.onrender.com/api/contact",  {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
